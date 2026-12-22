@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T22:24:05.301Z",
-  "totalChinaDomains": 107721,
+  "generatedAt": "2026-12-22T23:49:43.833Z",
+  "totalChinaDomains": 107673,
   "vendorCounts": {
-    "bytedance": 269,
-    "tencent": 862,
+    "bytedance": 268,
+    "tencent": 861,
     "alibaba": 227,
     "bilibili": 15,
     "xiaomi": 245,
@@ -11,5 +11,5 @@
     "qihoo360": 13,
     "apple": 1559
   },
-  "splitModuleLineCount": 6553
+  "splitModuleLineCount": 6549
 }
